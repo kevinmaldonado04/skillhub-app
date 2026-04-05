@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+    <rect width="512" height="512" fill="#06080f"/>
+    <rect x="76.8" y="76.8" width="358.4" height="358.4" rx="76.8" fill="#0d1117" stroke="#00e5ff" stroke-width="10.24"/>
+    <text x="50%" y="42%" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="71.68" fill="#00e5ff">SKILL</text>
+    <text x="50%" y="58%" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="71.68" fill="#e8ecf4">HUB</text>
+    <text x="50%" y="72%" text-anchor="middle" font-family="Arial,sans-serif" font-size="30.72" fill="#B52525">CYBER ARENA</text>
+  </svg>
